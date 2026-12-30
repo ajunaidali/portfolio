@@ -543,6 +543,16 @@ p {
     transition: transform 0.3s;
 }
 
+.umj-project-card .project-image-wrapper {
+    aspect-ratio: 16 / 9;
+    background: #020617;
+}
+
+.umj-project-image {
+    height: 100%;
+    object-position: center;
+}
+
 .project-card:hover .project-image {
     transform: scale(1.1);
 }
